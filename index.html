@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Request Quote</title>
+  <style>
+    body{font-family:Inter,system-ui,Segoe UI,Arial;margin:0;background:#f6f7fb;color:#111}
+    .wrap{max-width:640px;margin:48px auto;padding:24px;background:#fff;border-radius:12px;box-shadow:0 6px 24px rgba(17,24,39,0.06)}
+    h1{margin:0 0 12px;font-size:24px}
+    p.sub{margin:0 0 20px;color:#444;font-size:15px}
+    label{display:block;margin:12px 0 6px;font-weight:600}
+    input,textarea{width:100%;padding:10px;border:1px solid #e3e7ef;border-radius:8px;font-size:14px}
+    button{margin-top:14px;padding:12px 16px;border-radius:10px;border:0;font-weight:700;cursor:pointer;font-size:15px}
+    .primary{background:#111;color:#fff;transition:0.2s}
+    .primary:hover{background:#333}
+    footer{margin-top:30px;text-align:center;font-size:14px;color:#666}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Drop Your Quote ✨</h1>
+    <p class="sub">Punya kata-kata keren atau ide quotemu sendiri? Tulis aja di sini biar bisa jadi konten IG berikutnya!</p>
+
+    <form action="https://formspree.io/f/xyznpzdz" method="POST">
+      <label for="name">Nama</label>
+      <input id="name" name="name" type="text" placeholder="Nama kamu" required />
+
+      <label for="quote">Request Quote</label>
+      <textarea id="quote" name="quote" rows="5" placeholder="Tulis quotemu di sini" required></textarea>
+
+      <label for="notes">Catatan (opsional)</label>
+      <input id="notes" name="notes" type="text" placeholder="Contoh: gaya ringkas, serius, atau lucu" />
+
+      <button class="primary" type="submit">Kirim Sekarang 🚀</button>
+    </form>
+
+    <footer>@Cleosastra</footer>
+  </main>
+</body>
+</html>
